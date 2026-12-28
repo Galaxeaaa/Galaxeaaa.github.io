@@ -4,11 +4,13 @@
 
 ### Prerequisites
 
-Install [Node.js](https://nodejs.org) (npm is bundled with it). On macOS with Homebrew:
+Install [Node.js](https://nodejs.org) 24 (npm is bundled with it). The version is pinned in `.nvmrc`, which CI also uses. On macOS with Homebrew:
 
 ```bash
-brew install node
+brew install node@24
 ```
+
+`node@24` is not added to your `PATH` automatically, so follow the instructions Homebrew prints after installing.
 
 ### Install Dependencies
 
